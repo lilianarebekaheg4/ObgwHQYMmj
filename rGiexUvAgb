@@ -1,0 +1,11 @@
+import random
+
+# Generate a random list of numbers
+random_list = [random.randint(1, 100) for _ in range(10)]
+
+# Calculate the sum of the numbers in the list
+total_sum = sum(random_list)
+
+# Print the random list and the total sum
+print("Random list: ", random_list)
+print("Total sum: ", total_sum)
